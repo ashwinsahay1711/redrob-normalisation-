@@ -1,0 +1,22 @@
+JD-1 | Kakao | ML Engineer
+Required Skills:
+Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, SQL, Data Visualization
+
+Preferred Skills:
+NLP, BERT, Feature Engineering, Statistics
+
+
+JD-2 | Naver | Backend Engineer
+Required Skills:
+Java, Spring Boot, MySQL, PostgreSQL, Microservices, Docker, Kubernetes
+
+Preferred Skills:
+REST API, CI/CD, Redis
+
+
+JD-3 | Line | Frontend Engineer
+Required Skills:
+JavaScript, React, Vue, TypeScript, REST API, HTML/CSS
+
+Preferred Skills:
+Node.js, GraphQL, Redux, Jest, AWS

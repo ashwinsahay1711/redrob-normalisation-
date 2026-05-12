@@ -1,0 +1,10 @@
+01 | Arjun Sharma | Pyhton, MachineLearning, SQL, pandas, numpy, Deep-learning
+02 | Priya Nair | JavaScrpit, Reacts, Node.JS, MongoDb, REST api, HTML/CSS
+03 | Rahul Gupta | Java, Spring Boot, MySql, Microservices, Docker, kubernates
+04 | Sneha Patel | Python, TensorFlow, Keras, NLP, BERT, data-viz, matplotlib
+05 | Vikram Singh | C++, Algoritms, Data Structure, competitive programming, python
+06 | Ananya Krishnan | javascript, vue.js, python, flask, PostgreSQL, AWS, CI/CD
+07 | Karan Mehta | Python, Sklearn, XGboost, feature engineering, SQL, tableau
+08 | Deepika Rao | Java, Android, Kotlin, Firebase, REST, UI/UX, figma
+09 | Aditya Kumar | Reactjs, TypeScrpit, GraphQL, redux, tailwind, nodejs, jest
+10 | Meera Iyer | python, R, statistics, ML, regression, clustering, Power-BI

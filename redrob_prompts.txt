@@ -1,0 +1,60 @@
+PROMPT 1:
+Analyze the uploaded resume dataset and alias mapping.
+Identify:
+1. noisy skill tokens
+2. spelling mistakes
+3. inconsistent formatting
+4. multi-word phrases
+5. tokens that will be discarded
+6. normalization challenges
+Do not generate final code yet.
+
+PROMPT 2:
+Design a clean Python normalization pipeline for the uploaded resumes using the uploaded SKILL_ALIASES mapping.
+
+PROMPT 3:
+Help me validate normalization outputs for every resume.
+Show:
+- raw skills
+- normalized skills
+- discarded tokens
+- final canonical skills
+
+PROMPT 4:
+Generate a shared vocabulary from normalized and deduplicated resume skills.
+Sort alphabetically and explain vocabulary consistency.
+
+PROMPT 5:
+Help me manually implement TF, IDF, and TF-IDF generation in Python.
+Constraints:
+- TF = 1/N
+- IDF = ln(10 / df(skill))
+- no smoothing
+- use math.log
+
+PROMPT 6:
+Help me convert the uploaded job descriptions into binary vectors using the shared vocabulary.
+
+PROMPT 7:
+Help me manually implement cosine similarity between resume TF-IDF vectors and JD binary vectors.
+
+PROMPT 8:
+Design the final ranking pipeline.
+Requirements:
+- descending score order
+- alphabetical tie-breaking
+- round scores to 2 decimals
+- output top 3 candidates per JD
+
+PROMPT 9:
+Review my implementation for edge cases and hidden bugs.
+
+PROMPT 10:
+Refactor my Python implementation for readability and modularity.
+
+PROMPT 11:
+Help me prepare concise interview-style explanations for:
+- TF-IDF
+- cosine similarity
+- normalization
+- vocabulary consistency

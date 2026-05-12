@@ -1,0 +1,16 @@
+Rules:
+- Use only Python standard libraries
+- No numpy, pandas, sklearn
+- Use natural logarithm
+- No smoothing in IDF
+- Round scores to 2 decimals
+- Break ties alphabetically
+
+Workflow:
+1. Normalize skills
+2. Deduplicate skills
+3. Build vocabulary
+4. Compute TF-IDF
+5. Build JD binary vectors
+6. Compute cosine similarity
+7. Rank candidates
